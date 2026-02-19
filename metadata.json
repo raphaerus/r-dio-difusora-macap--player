@@ -1,0 +1,5 @@
+{
+  "name": "Rádio Difusora Macapá Player",
+  "description": "A modern web-based radio player for Rádio Difusora Macapá 630 AM, featuring live streaming and program information powered by the Gemini API.",
+  "requestFramePermissions": []
+}
