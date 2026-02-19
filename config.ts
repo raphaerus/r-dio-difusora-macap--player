@@ -38,7 +38,7 @@ export const config: AppConfig = {
     },
     program: {
         name: "A Noite é Nossa - Das 20h às 22h",
-        description: `A Rádio Difusora de Macapá (630 AM) é a emissora pioneira do Amapá, levando informação, cultura e entretenimento para todo o estado.\n\n"A Noite é Nossa" é o seu companheiro nas noites amapaenses, trazendo uma seleção musical especial, notícias locais e participação dos ouvintes. Sintonize para fechar o seu dia com a melhor companhia do rádio.`,
+        description: `A Rádio Difusora de Macapá (630 AM) é a emissora pioneira do Amapá, levando informação, cultura e entretenimento para todo o estado.\n\n"A Noite é Nossa" é o seu companheiro nas noites amapaenses, trazendo uma seleção musical especial, notícias locais e participação dos ouvintes pedindo suas músicas. Sintonize para fechar o seu dia com a melhor companhia do rádio, Apresentação Costa Chaves.`,
         logo: "/logo.png" // Arquivo local em public/logo.png
     },
     defaultThemeIndex: 4, // Galaxy (Roxo) como padrão

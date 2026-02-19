@@ -25,6 +25,14 @@ Este projeto é um web player moderno e customizável para rádio online, constr
     npm run build
     ```
 
+## ☁️ Deploy no Vercel
+
+1.  Crie um novo projeto no [Vercel](https://vercel.com).
+2.  Importe seu repositório do GitHub.
+3.  O Vercel detectará automaticamente que é um projeto **Vite**.
+4.  As configurações de Build (`npm run build`) e Output (`dist`) já estarão corretas.
+5.  Clique em **Deploy**.
+
 ## ⚙️ Configuração
 
 Toda a configuração do player está centralizada no arquivo `config.ts`. Você não precisa mexer no código complexo para alterar textos, cores ou links.
