@@ -24,3 +24,8 @@ body {
   min-width: 320px;
   min-height: 100vh;
 }
+
+svg {
+  display: block;
+  vertical-align: middle;
+}

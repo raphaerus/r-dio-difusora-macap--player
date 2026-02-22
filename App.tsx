@@ -69,11 +69,11 @@ const App: React.FC = () => {
                     style={{ boxShadow: `0 25px 50px -12px ${currentTheme.colors.primary}20` }}>
 
                     {config.program.logo && (
-                        <div className="w-full h-40 bg-black/20 flex items-center justify-center p-4">
+                        <div className="w-full h-auto max-h-48 bg-black/20 flex items-center justify-center p-4">
                             <img
                                 src={config.program.logo}
                                 alt={config.program.name}
-                                className="h-full object-contain filter drop-shadow-lg"
+                                className="max-h-40 w-auto object-contain filter drop-shadow-lg"
                                 onError={(e) => {
                                     (e.target as HTMLImageElement).style.display = 'none'; // Hide if fails
                                 }}
