@@ -34,8 +34,8 @@ export const config: AppConfig = {
     station: {
         name: "Difusora Macapá",
         frequency: "630 AM",
-        /*streamUrl: "https://webradio.amsolution.com.br/radio/8100/radio.mp3?1770820637896"*/
-        streamUrl: "https://secure.live-streams.nl/flac.flac"
+        streamUrl: "https://webradio.amsolution.com.br/radio/8100/radio.mp3?1770820637896"
+       /* streamUrl: "https://secure.live-streams.nl/flac.flac"*/
     },
     program: {
         name: "A Noite é Nossa - Das 20h às 22h",
